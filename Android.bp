@@ -46,6 +46,7 @@ java_library_static {
       "//frameworks/base/services/lskfreset",
       "//frameworks/base/services/tests/lskfreset",
       "//packages/apps/Car/SensitiveAppLock:__pkg__",
+      "//vendor:__subpackages__",
     ],
 
     srcs: [
